@@ -1,13 +1,22 @@
 {
   "005930": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "prev_prediction": "불확실",
-      "prev_p_up": 49.8,
+      "prev_p_up": 48.6,
       "actual_direction": null,
       "actual_change_pct": null,
       "correct": null,
       "is_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "prev_prediction": "불확실",
+      "prev_p_up": 49.8,
+      "actual_direction": "상승",
+      "actual_change_pct": 0.05,
+      "correct": null,
+      "is_preview": false
     },
     {
       "date": "2026-12-07",
@@ -269,26 +278,26 @@
       "actual_change_pct": 4.68,
       "correct": null,
       "is_preview": false
-    },
-    {
-      "date": "2026-10-26",
-      "prev_prediction": "불확실",
-      "prev_p_up": 46.6,
-      "actual_direction": "보합",
-      "actual_change_pct": 0.0,
-      "correct": null,
-      "is_preview": false
     }
   ],
   "000660": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "prev_prediction": "불확실",
-      "prev_p_up": 51.0,
+      "prev_p_up": 49.8,
       "actual_direction": null,
       "actual_change_pct": null,
       "correct": null,
       "is_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "prev_prediction": "불확실",
+      "prev_p_up": 51.0,
+      "actual_direction": "상승",
+      "actual_change_pct": 2.77,
+      "correct": null,
+      "is_preview": false
     },
     {
       "date": "2026-12-07",
@@ -548,15 +557,6 @@
       "prev_p_up": 46.6,
       "actual_direction": "상승",
       "actual_change_pct": 5.89,
-      "correct": null,
-      "is_preview": false
-    },
-    {
-      "date": "2026-10-26",
-      "prev_prediction": "불확실",
-      "prev_p_up": 46.6,
-      "actual_direction": "상승",
-      "actual_change_pct": 2.14,
       "correct": null,
       "is_preview": false
     }
