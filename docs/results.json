@@ -3,32 +3,32 @@
     "meta": {
       "ticker": "005930",
       "name": "삼성전자",
-      "analyzed_at": "2026-12-17 15:17:07"
+      "analyzed_at": "2026-12-17 22:35:09"
     },
     "price": {
-      "current": 179200,
-      "change_pct": 2.52
+      "current": 180800,
+      "change_pct": 3.43
     },
     "recommendation": {
       "action": "관망 (HOLD)",
       "emoji": "🟡",
-      "total_score": 1,
-      "strength_pct": 6.7,
-      "strength_label": "약한 추천",
-      "entry": 179200,
-      "target": 179200,
+      "total_score": 0,
+      "strength_pct": 0.0,
+      "strength_label": "해당 없음",
+      "entry": 180800,
+      "target": 180800,
       "target_pct": 0,
-      "stop_loss": 179200,
+      "stop_loss": 180800,
       "stop_loss_pct": 0
     },
     "levels": {
       "support": [
-        165748,
-        214660,
+        165882,
+        214686,
         166000
       ],
       "resistance": [
-        199571,
+        199597,
         210500
       ]
     },
@@ -36,31 +36,230 @@
       {
         "name": "RSI",
         "score": 0,
-        "detail": "43.3 → 중립",
+        "detail": "44.4 → 중립",
         "arrow": "─"
       },
       {
         "name": "MACD",
         "score": 1,
-        "detail": "MACD(-7506.8) > Signal(-7882.8) → 매수",
+        "detail": "MACD(-7379.1) > Signal(-7857.3) → 매수",
         "arrow": "▲"
       },
       {
         "name": "BB",
         "score": 0,
-        "detail": "밴드 내 40% 위치 (중립) [165,748~199,572]",
+        "detail": "밴드 내 44% 위치 (중립) [165,882~199,598]",
         "arrow": "─"
       },
       {
         "name": "MA",
         "score": -1,
-        "detail": "↑MA5(176,140)  ↓MA20(182,660)  ↓MA60(214,660)",
+        "detail": "↑MA5(176,460)  ↓MA20(182,740)  ↓MA60(214,687)",
         "arrow": "▼"
       },
       {
         "name": "VOL",
         "score": 0,
-        "detail": "평균 수준(0.8x) → 중립",
+        "detail": "평균 수준(1.0x) → 중립",
+        "arrow": "─"
+      },
+      {
+        "name": "CANDLE",
+        "score": 0,
+        "detail": "도지(중립 — 추세 전환 경고)",
+        "arrow": "─"
+      }
+    ],
+    "patterns": [
+      {
+        "name": "도지",
+        "detail": "중립 — 추세 전환 경고"
+      }
+    ],
+    "forecast": {
+      "p_up": 49.8,
+      "p_down": 50.2,
+      "direction": "불확실",
+      "direction_emoji": "↔️",
+      "confidence": "낮음",
+      "conf_range": 10.0,
+      "indicators": [
+        {
+          "name": "RSI",
+          "p_up": 50.0,
+          "weight": 25,
+          "reason": "RSI 44.4 중립 → 방향 불명 50%"
+        },
+        {
+          "name": "MACD",
+          "p_up": 55.0,
+          "weight": 20,
+          "reason": "MACD 매수권 → 상승 유지 55%"
+        },
+        {
+          "name": "볼린저밴드",
+          "p_up": 50.0,
+          "weight": 15,
+          "reason": "볼린저 중립 (44%) → 방향 불명 50%"
+        },
+        {
+          "name": "이동평균선",
+          "p_up": 46.0,
+          "weight": 15,
+          "reason": "MA 혼재 (1/3) → 중립 50%"
+        },
+        {
+          "name": "거래량",
+          "p_up": 50.0,
+          "weight": 10,
+          "reason": "거래량 보통(1.0x) → 중립 50%"
+        },
+        {
+          "name": "캔들패턴",
+          "p_up": 50.0,
+          "weight": 10,
+          "reason": "패턴 없음 → 중립 50%"
+        },
+        {
+          "name": "피보나치",
+          "p_up": 38.2,
+          "weight": 5,
+          "reason": "오늘 양봉 → 내일 하락 38.2% (피보나치 반전)"
+        }
+      ]
+    },
+    "verify": {
+      "recent_closes": [
+        {
+          "date": "2026-12-11",
+          "price": 179500
+        },
+        {
+          "date": "2026-12-14",
+          "price": 175200
+        },
+        {
+          "date": "2026-12-15",
+          "price": 172000
+        },
+        {
+          "date": "2026-12-16",
+          "price": 174800
+        },
+        {
+          "date": "2026-12-17",
+          "price": 180800
+        }
+      ],
+      "rsi": [
+        {
+          "date": "2026-12-15",
+          "value": 37.92
+        },
+        {
+          "date": "2026-12-16",
+          "value": 40.02
+        },
+        {
+          "date": "2026-12-17",
+          "value": 44.35
+        }
+      ],
+      "macd": [
+        {
+          "date": "2026-12-15",
+          "macd": -7827.9,
+          "signal": -7997.28,
+          "hist": 169.38
+        },
+        {
+          "date": "2026-12-16",
+          "macd": -7895.08,
+          "signal": -7976.84,
+          "hist": 81.76
+        },
+        {
+          "date": "2026-12-17",
+          "macd": -7379.12,
+          "signal": -7857.3,
+          "hist": 478.18
+        }
+      ],
+      "bollinger": {
+        "upper": 199598.0,
+        "middle": 182740.0,
+        "lower": 165882.0
+      },
+      "moving_averages": {
+        "MA5": 176460.0,
+        "MA20": 182740.0,
+        "MA60": 214687.0,
+        "MA120": 239935.0
+      }
+    }
+  },
+  "000660": {
+    "meta": {
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "analyzed_at": "2026-12-17 22:35:10"
+    },
+    "price": {
+      "current": 1245000,
+      "change_pct": 5.6
+    },
+    "recommendation": {
+      "action": "관망 (HOLD)",
+      "emoji": "🟡",
+      "total_score": 1,
+      "strength_pct": 6.7,
+      "strength_label": "약한 추천",
+      "entry": 1245000,
+      "target": 1245000,
+      "target_pct": 0,
+      "stop_loss": 1245000,
+      "stop_loss_pct": 0
+    },
+    "levels": {
+      "support": [
+        1020126,
+        1355716,
+        1003000
+      ],
+      "resistance": [
+        1362073,
+        1431000
+      ]
+    },
+    "indicators": [
+      {
+        "name": "RSI",
+        "score": 0,
+        "detail": "51.2 → 중립",
+        "arrow": "─"
+      },
+      {
+        "name": "MACD",
+        "score": 1,
+        "detail": "MACD(-17154.3) > Signal(-24256.8) → 매수",
+        "arrow": "▲"
+      },
+      {
+        "name": "BB",
+        "score": 0,
+        "detail": "밴드 내 66% 위치 (중립) [1,020,126~1,362,074]",
+        "arrow": "─"
+      },
+      {
+        "name": "MA",
+        "score": -1,
+        "detail": "↑MA5(1,191,000)  ↑MA20(1,191,100)  ↓MA60(1,355,717)  【MA5/20 데드크로스】",
+        "arrow": "▼"
+      },
+      {
+        "name": "VOL",
+        "score": 0,
+        "detail": "평균 수준(0.7x) → 중립",
         "arrow": "─"
       },
       {
@@ -88,7 +287,7 @@
           "name": "RSI",
           "p_up": 50.0,
           "weight": 25,
-          "reason": "RSI 43.3 중립 → 방향 불명 50%"
+          "reason": "RSI 51.2 중립 → 방향 불명 50%"
         },
         {
           "name": "MACD",
@@ -100,201 +299,7 @@
           "name": "볼린저밴드",
           "p_up": 50.0,
           "weight": 15,
-          "reason": "볼린저 중립 (40%) → 방향 불명 50%"
-        },
-        {
-          "name": "이동평균선",
-          "p_up": 46.0,
-          "weight": 15,
-          "reason": "MA 혼재 (1/3) → 중립 50%"
-        },
-        {
-          "name": "거래량",
-          "p_up": 50.0,
-          "weight": 10,
-          "reason": "거래량 보통(0.8x) → 중립 50%"
-        },
-        {
-          "name": "캔들패턴",
-          "p_up": 55.0,
-          "weight": 10,
-          "reason": "상승 패턴 우세 (1개) → 상승 55%"
-        },
-        {
-          "name": "피보나치",
-          "p_up": 61.8,
-          "weight": 5,
-          "reason": "오늘 음봉 → 내일 상승 61.8% (피보나치 반전)"
-        }
-      ]
-    },
-    "verify": {
-      "recent_closes": [
-        {
-          "date": "2026-12-11",
-          "price": 179500
-        },
-        {
-          "date": "2026-12-14",
-          "price": 175200
-        },
-        {
-          "date": "2026-12-15",
-          "price": 172000
-        },
-        {
-          "date": "2026-12-16",
-          "price": 174800
-        },
-        {
-          "date": "2026-12-17",
-          "price": 179200
-        }
-      ],
-      "rsi": [
-        {
-          "date": "2026-12-15",
-          "value": 37.92
-        },
-        {
-          "date": "2026-12-16",
-          "value": 40.02
-        },
-        {
-          "date": "2026-12-17",
-          "value": 43.26
-        }
-      ],
-      "macd": [
-        {
-          "date": "2026-12-15",
-          "macd": -7827.9,
-          "signal": -7997.28,
-          "hist": 169.38
-        },
-        {
-          "date": "2026-12-16",
-          "macd": -7895.08,
-          "signal": -7976.84,
-          "hist": 81.76
-        },
-        {
-          "date": "2026-12-17",
-          "macd": -7506.75,
-          "signal": -7882.82,
-          "hist": 376.07
-        }
-      ],
-      "bollinger": {
-        "upper": 199572.0,
-        "middle": 182660.0,
-        "lower": 165748.0
-      },
-      "moving_averages": {
-        "MA5": 176140.0,
-        "MA20": 182660.0,
-        "MA60": 214660.0,
-        "MA120": 239922.0
-      }
-    }
-  },
-  "000660": {
-    "meta": {
-      "ticker": "000660",
-      "name": "SK하이닉스",
-      "analyzed_at": "2026-12-17 15:17:08"
-    },
-    "price": {
-      "current": 1223000,
-      "change_pct": 3.73
-    },
-    "recommendation": {
-      "action": "관망 (HOLD)",
-      "emoji": "🟡",
-      "total_score": 0,
-      "strength_pct": 0.0,
-      "strength_label": "해당 없음",
-      "entry": 1223000,
-      "target": 1223000,
-      "target_pct": 0,
-      "stop_loss": 1223000,
-      "stop_loss_pct": 0
-    },
-    "levels": {
-      "support": [
-        1020207,
-        1355350,
-        1003000
-      ],
-      "resistance": [
-        1359792,
-        1431000
-      ]
-    },
-    "indicators": [
-      {
-        "name": "RSI",
-        "score": 0,
-        "detail": "49.6 → 중립",
-        "arrow": "─"
-      },
-      {
-        "name": "MACD",
-        "score": 1,
-        "detail": "MACD(-18909.3) > Signal(-24607.8) → 매수",
-        "arrow": "▲"
-      },
-      {
-        "name": "BB",
-        "score": 0,
-        "detail": "밴드 내 60% 위치 (중립) [1,020,208~1,359,792]",
-        "arrow": "─"
-      },
-      {
-        "name": "MA",
-        "score": -1,
-        "detail": "↑MA5(1,186,600)  ↑MA20(1,190,000)  ↓MA60(1,355,350)  【MA5/20 데드크로스】",
-        "arrow": "▼"
-      },
-      {
-        "name": "VOL",
-        "score": 0,
-        "detail": "평균 수준(0.6x) → 중립",
-        "arrow": "─"
-      },
-      {
-        "name": "CANDLE",
-        "score": 0,
-        "detail": "특이 패턴 없음",
-        "arrow": "─"
-      }
-    ],
-    "patterns": [],
-    "forecast": {
-      "p_up": 52.2,
-      "p_down": 47.8,
-      "direction": "불확실",
-      "direction_emoji": "↔️",
-      "confidence": "낮음",
-      "conf_range": 10.0,
-      "indicators": [
-        {
-          "name": "RSI",
-          "p_up": 50.0,
-          "weight": 25,
-          "reason": "RSI 49.6 중립 → 방향 불명 50%"
-        },
-        {
-          "name": "MACD",
-          "p_up": 55.0,
-          "weight": 20,
-          "reason": "MACD 매수권 → 상승 유지 55%"
-        },
-        {
-          "name": "볼린저밴드",
-          "p_up": 50.0,
-          "weight": 15,
-          "reason": "볼린저 중립 (60%) → 방향 불명 50%"
+          "reason": "볼린저 중립 (66%) → 방향 불명 50%"
         },
         {
           "name": "이동평균선",
@@ -306,19 +311,19 @@
           "name": "거래량",
           "p_up": 50.0,
           "weight": 10,
-          "reason": "거래량 보통(0.6x) → 중립 50%"
+          "reason": "거래량 보통(0.7x) → 중립 50%"
         },
         {
           "name": "캔들패턴",
-          "p_up": 50.0,
+          "p_up": 55.0,
           "weight": 10,
-          "reason": "패턴 없음 → 중립 50%"
+          "reason": "상승 패턴 우세 (1개) → 상승 55%"
         },
         {
           "name": "피보나치",
-          "p_up": 61.8,
+          "p_up": 38.2,
           "weight": 5,
-          "reason": "오늘 음봉 → 내일 상승 61.8% (피보나치 반전)"
+          "reason": "오늘 양봉 → 내일 하락 38.2% (피보나치 반전)"
         }
       ]
     },
@@ -342,7 +347,7 @@
         },
         {
           "date": "2026-12-17",
-          "price": 1223000
+          "price": 1245000
         }
       ],
       "rsi": [
@@ -356,7 +361,7 @@
         },
         {
           "date": "2026-12-17",
-          "value": 49.59
+          "value": 51.2
         }
       ],
       "macd": [
@@ -374,21 +379,21 @@
         },
         {
           "date": "2026-12-17",
-          "macd": -18909.26,
-          "signal": -24607.76,
-          "hist": 5698.5
+          "macd": -17154.27,
+          "signal": -24256.76,
+          "hist": 7102.49
         }
       ],
       "bollinger": {
-        "upper": 1359792.0,
-        "middle": 1190000.0,
-        "lower": 1020208.0
+        "upper": 1362074.0,
+        "middle": 1191100.0,
+        "lower": 1020126.0
       },
       "moving_averages": {
-        "MA5": 1186600.0,
-        "MA20": 1190000.0,
-        "MA60": 1355350.0,
-        "MA120": 1594583.0
+        "MA5": 1191000.0,
+        "MA20": 1191100.0,
+        "MA60": 1355717.0,
+        "MA120": 1594767.0
       }
     }
   }

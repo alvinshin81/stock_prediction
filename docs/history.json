@@ -3,7 +3,7 @@
     {
       "date": "2026-12-18",
       "prev_prediction": "불확실",
-      "prev_p_up": 51.5,
+      "prev_p_up": 49.8,
       "actual_direction": null,
       "actual_change_pct": null,
       "correct": null,
@@ -14,7 +14,7 @@
       "prev_prediction": "불확실",
       "prev_p_up": 49.8,
       "actual_direction": "상승",
-      "actual_change_pct": 2.52,
+      "actual_change_pct": 3.43,
       "correct": null,
       "is_preview": false
     },
@@ -284,7 +284,7 @@
     {
       "date": "2026-12-18",
       "prev_prediction": "불확실",
-      "prev_p_up": 52.2,
+      "prev_p_up": 51.5,
       "actual_direction": null,
       "actual_change_pct": null,
       "correct": null,
@@ -295,7 +295,7 @@
       "prev_prediction": "불확실",
       "prev_p_up": 48.6,
       "actual_direction": "상승",
-      "actual_change_pct": 3.73,
+      "actual_change_pct": 5.6,
       "correct": null,
       "is_preview": false
     },
